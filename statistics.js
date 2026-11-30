@@ -1,0 +1,1 @@
+export function summarize(rows){const count=rows.length,correct=rows.filter(x=>x.correct).length,times=rows.map(x=>x.seconds).sort((a,b)=>a-b);return {count,correct,accuracy:count?Math.round(correct/count*100):0,average:count?times.reduce((a,b)=>a+b,0)/count:0,median:count?(times[Math.floor((count-1)/2)]+times[Math.floor(count/2)])/2:0}}
