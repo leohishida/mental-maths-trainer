@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+  <meta name="theme-color" content="#101827">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <link rel="manifest" href="./manifest.json">
+  <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="./icons/icon.svg">
+  <link rel="stylesheet" href="./styles.css">
+  <title>EPSO Mental Maths</title>
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <button id="backBtn" class="icon-btn hidden" aria-label="Back">←</button>
+      <div><strong>EPSO Mental Maths</strong><span id="offlineBadge" class="offline-badge">Checking offline…</span></div>
+    </header>
+
+    <main id="mainView" class="main-view"></main>
+
+    <nav id="bottomNav" class="bottom-nav" aria-label="Primary">
+      <button data-view="practice" class="active"><span>∑</span><small>Practice</small></button>
+      <button data-view="daily"><span>◆</span><small>Daily</small></button>
+      <button data-view="techniques"><span>◎</span><small>Techniques</small></button>
+      <button data-view="stats"><span>▥</span><small>Statistics</small></button>
+      <button data-view="settings"><span>⚙</span><small>Settings</small></button>
+    </nav>
+  </div>
+
+  <div id="toast" class="toast" role="status"></div>
+  <script type="module" src="./app.js"></script>
+</body>
+</html>
