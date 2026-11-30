@@ -1,0 +1,5 @@
+<!doctype html><meta charset="utf-8"><title>Maths tests</title><pre id="result">Running…</pre><script type="module">
+import {categories,generate,valid,choices} from '../questions.js';
+import {summarize} from '../statistics.js';
+let count=0;try{for(const c of categories)for(let l=0;l<4;l++)for(let i=0;i<200;i++){const q=generate(c,l),a=choices(q.answer);if(!q.question||!Number.isFinite(q.answer)||!valid(q.answer,q.answer)||a.length!==4||new Set(a).size!==4||!a.includes(q.answer)||valid('',q.answer)||valid(q.answer+1,q.answer))throw Error(c+' '+JSON.stringify(q));count++}if(!valid('12,5',12.5)||valid('12x',12)||summarize([{correct:true,seconds:2},{correct:false,seconds:4}]).median!==3)throw Error('Validation or statistics');document.getElementById('result').textContent='PASS: '+count+' generated questions, validation, choices and statistics.'}catch(e){document.getElementById('result').textContent='FAIL: '+e;throw e}
+</script>
