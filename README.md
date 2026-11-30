@@ -1,6 +1,6 @@
-# EPSO Mental Maths Trainer
+# Mental Maths Trainer
 
-A mobile-first, installable, offline Progressive Web App for mental arithmetic practice, designed for EPSO numerical-reasoning preparation.
+A mobile-first, installable, offline Progressive Web App for mental arithmetic practice, designed to improve numerical reasoning and calculation speed.
 
 ## Run locally
 
